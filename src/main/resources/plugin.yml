@@ -1,0 +1,7 @@
+name: LegendaryCrossbow
+version: 1.0.0
+main: ru.example.legendarycrossbow.LegendaryCrossbow
+api-version: '26.3'
+commands:
+  lcrossbow:
+    permission: legendarycrossbow.give
